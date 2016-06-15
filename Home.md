@@ -20,7 +20,9 @@ DC.get('p')
 ```
 
 The results for the above are as follows:
+
 Out[1]: array([0, 1, 2, 3, 4, 5, 6, 7, 8, 9])
+
 Out[2]: array([0, 2, 4, 6, 8, 10, 12, 14, 16, 18])
 
 
